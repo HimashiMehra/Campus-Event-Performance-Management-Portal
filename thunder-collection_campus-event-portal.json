@@ -1,0 +1,149 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Campus Event & Performance Portal",
+  "dateExported": "2026-12-09T09:15:00.000Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "cepp-req-01",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "01. Health Check",
+      "url": "http://localhost:5000/api/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "cepp-req-02",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "02. Login Admin",
+      "url": "http://localhost:5000/api/auth/login",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"admin@campus.edu\",\n  \"password\": \"password123\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "cepp-req-03",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "03. Login Student",
+      "url": "http://localhost:5000/api/auth/login",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"student@campus.edu\",\n  \"password\": \"password123\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "cepp-req-04",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "04. Get All Events",
+      "url": "http://localhost:5000/api/events",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "cepp-req-05",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "05. Get Live Events",
+      "url": "http://localhost:5000/api/events?status=live",
+      "method": "GET",
+      "sortNum": 50000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [],
+      "params": [
+        { "name": "status", "value": "live", "isPath": false }
+      ],
+      "tests": []
+    },
+    {
+      "_id": "cepp-req-06",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "06. Filter Cultural Events by Search",
+      "url": "http://localhost:5000/api/events?type=cultural&search=Euphoria",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [],
+      "params": [
+        { "name": "type", "value": "cultural", "isPath": false },
+        { "name": "search", "value": "Euphoria", "isPath": false }
+      ],
+      "tests": []
+    },
+    {
+      "_id": "cepp-req-07",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "07. Admin Analytics & Time-Slot Tracker",
+      "url": "http://localhost:5000/api/events/analytics/summary",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [
+        { "name": "Authorization", "value": "Bearer PASTE_ADMIN_TOKEN_HERE" }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "cepp-req-08",
+      "colId": "cepp-col-01",
+      "containerId": "",
+      "name": "08. AI Chat Assistant Query",
+      "url": "http://localhost:5000/api/chat",
+      "method": "POST",
+      "sortNum": 80000,
+      "created": "2026-12-09T09:15:00.000Z",
+      "modified": "2026-12-09T09:15:00.000Z",
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"message\": \"What are the upcoming events?\"\n}",
+        "form": []
+      },
+      "tests": []
+    }
+  ]
+}
